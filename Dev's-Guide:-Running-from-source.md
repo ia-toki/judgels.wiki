@@ -6,7 +6,8 @@ This section explains how to run the Judgels platform locally from source, with 
 - [Setting up Jophiel](#setting-up-jophiel)
 - [Setting up Uriel](#setting-up-uriel)
 - [Running the microservices](#running-the-microservices)
-- [Optional: setting up Sandalphon](#optional-setting-up-sandalphon)
+- [Optional: setting up Sandalphon (staging)](#optional-setting-up-sandalphon-staging)
+- [Optional: setting up Sandalphon (locally)](#optional-setting-up-sandalphon-locally)
 - [Optional: setting up Sealtiel](#optional-setting-up-sealtiel)
 - [Miscellaneous](#miscellaneous)
 
@@ -87,7 +88,7 @@ The steps are similar to Jophiel's above. Just replace replace all occurrences o
 
 Congratulations, you have successfully run Judgels from source!
 
-## Optional: setting up Sandalphon
+## Optional: setting up Sandalphon (staging)
 
 To be able to view problems, you can connect your Uriel to TOKI's staging Sandalphon as follows:
 
@@ -97,22 +98,24 @@ To be able to view problems, you can connect your Uriel to TOKI's staging Sandal
 
        sandalphon:
          baseUrl: https://sandalphon.tlx.toki-staging.org
-         clientJid: JIDSACL-staging
+         clientJid: JIDSACL-uriel-staging
          clientSecret: sandalphon-staging
 
 1. Verify that you can view the problems in the contests.
 
-## Optional: setting up Sandalphon in local
+## Optional: setting up Sandalphon (locally)
 
-To be able to view problems, you can connect your Uriel to TOKI's staging Sandalphon as follows:
+You can also run Sandalphon from source locally.
 
-1. Create local database named `judgels_sandalphon`
-1. Go to directory `judgels-legacy/sandalphon/conf`
-1. Copy application configuration:
+1. Create a new local database called `judgels_sandalphon`.
+1. Go to Sandalphon directory (`judgels-legacy/sandalphon`).
+1. Copy the example config:
 
-		cp application_default.conf application.conf
-1. Open `application.conf`. Under database:, modify `url`, `user`, and `password` as necessary.
-1. Run `../gradlew runPlayBinary`
+       cp application_default.conf application.conf
+
+1. Open the config file `application.conf`.
+1. Under `db.default`, modify `url`, `username`, and `password` as necessary.
+1. To run Sandalphon locally, run `../gradlew run`.
 
 ## Optional: setting up Sealtiel
 
