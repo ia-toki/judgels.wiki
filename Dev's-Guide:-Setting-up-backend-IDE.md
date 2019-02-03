@@ -2,6 +2,7 @@ This sections explains how to set up IDE for local backend development.
 
 - [Prerequisites](#prerequisites)
 - [Setting up IDEA project](#setting-up-idea-project)
+- [Setting up IDEA project (for legacy backends)](#setting-up-idea-project-for-legacy-backends)
 - [Running server from IDEA](#running-server-from-idea)
 - [Miscellaneous](#miscellaneous)
 
@@ -26,6 +27,10 @@ We highly recommend using IntelliJ IDEA. This section will only cover setup on I
 1. Try building the project by clicking **Build** -> **Rebuild Project**.
 1. After this, the generated classes should be created. However, they are not marked as source classes yet. To fix this, run `./gradlew idea` again, and then rebuild again.
 1. If the build succeeded, you're all set!
+
+## Setting up IDEA project (for legacy backends)
+
+To develop legacy backends such as Sandalphon, the steps are similar, but inside the directory `judgels-legacy` instead. Note that this will be a separate IDEA project for legacy backend development.
 
 ## Running server from IDEA
 
