@@ -102,6 +102,18 @@ To be able to view problems, you can connect your Uriel to TOKI's staging Sandal
 
 1. Verify that you can view the problems in the contests.
 
+## Optional: setting up Sandalphon in local
+
+To be able to view problems, you can connect your Uriel to TOKI's staging Sandalphon as follows:
+
+1. Create local database named `judgels_sandalphon`
+1. Go to directory `judgels-legacy/sandalphon/conf`
+1. Copy application configuration:
+
+		cp application_default.conf application.conf
+1. Open `application.conf`. Under database:, modify `url`, `user`, and `password` as necessary.
+1. Run `../gradlew runPlayBinary`
+
 ## Optional: setting up Sealtiel
 
 To be able to view submit solutions, you can connect your Uriel to TOKI's staging Sealtiel as follows:
