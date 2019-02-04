@@ -111,7 +111,7 @@ You can also run Sandalphon from source locally.
 1. Go to Sandalphon directory (`judgels-legacy/sandalphon`).
 1. Copy the example config:
 
-       cp application_default.conf application.conf
+       cp conf/application_default.conf conf/application.conf
 
 1. Open the config file `application.conf`.
 1. Under `db.default`, modify `url`, `username`, and `password` as necessary.
