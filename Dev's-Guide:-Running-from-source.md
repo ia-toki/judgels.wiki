@@ -115,8 +115,14 @@ You can also run Sandalphon from source locally.
 
 1. Open the config file `application.conf`.
 1. Under `db.default`, modify `url`, `username`, and `password` as necessary.
-1. Under directory `judgels/judgels-legacy` create directory `var/data`
 1. Run Sandalphon locally, run `../gradlew runPlayBinary`.
+1. To connect Uriel and Sandalphon, edit the config file `judgels-backends/uriel/uriel-dist/var/conf/uriel.yml`. Under `uriel:`, set the `sandalphon:` keys as follows:
+```
+sandalphon:
+    baseUrl: https://localhost:9002
+    clientJid: JIDSACL-uriel-local
+    clientSecret: sandalphon-local
+```
 1. Now, you can access Sandalphon at `localhost:9002` to add problem and insert into contest.
 
 ## Optional: setting up Sealtiel
