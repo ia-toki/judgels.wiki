@@ -101,7 +101,7 @@ To be able to view problems, you can connect your Uriel to TOKI's staging Sandal
 1. Under `uriel:`, set the `sandalphon:` keys as follows:
 
        sandalphon:
-         baseUrl: https://sandalphon.tlx.toki-staging.org
+         baseUrl: https://sandalphon.tlx-staging.toki.id
          clientJid: JIDSACL-uriel-staging
          clientSecret: sandalphon-staging
 
@@ -131,14 +131,14 @@ sandalphon:
 
 ## Optional: setting up Sealtiel
 
-To be able to view submit solutions, you can connect your Uriel to TOKI's staging Sealtiel as follows:
+To be able to submit solutions, you can connect your Uriel to TOKI's staging Sealtiel as follows:
 
 1. Go to Uriel directory (`judgels-backends/uriel`).
 1. Open the config file `uriel-dist/var/conf/uriel.yml`.
 1. Under `uriel:`, set the `sealtiel:` keys as follows:
 
        sealtiel:
-         baseUrl: https://sealtiel.tlx.toki-staging.org
+         baseUrl: https://sealtiel.tlx-staging.toki.id
          clientJid: JIDSECL-uriel-staging
          clientSecret: sealtiel-staging
 
