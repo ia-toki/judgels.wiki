@@ -102,7 +102,7 @@ To be able to view problems, you can connect your Uriel to TOKI's staging Sandal
 
        sandalphon:
          baseUrl: https://sandalphon.tlx-staging.toki.id
-         clientJid: JIDSACL-uriel-staging
+         clientJid: JIDSACL-uriel
          clientSecret: sandalphon-staging
 
 1. Verify that you can view the problems in the contests.
