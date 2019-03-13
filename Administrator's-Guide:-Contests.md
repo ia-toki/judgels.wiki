@@ -31,18 +31,19 @@ Contests have the following general settings:
 May be given extra management permissions selectively.
 
 **Manager**: actively manage a contest.
+- *(all supervisor permissions)*
+- Edit contest settings
+- Add/remove problems
+- Add/remove contestants, supervisors, managers and admins.
 - See all submissions and verdicts
 - Regrade submissions
 - Answer clarifications (if enabled)
-- See unfrozen scoreboard
 - Add/remove contestants and supervisors
 - Give extra management permissions to supervisors
 
 **Administrator**:
-- Edit contest settings
-- Add/remove problems
-- Add/remove contestants, supervisors, managers and admins.
-- Give extra management permissions to supervisors
+- *(all manager permissions)*
+- Create contests
 
 Note: the contest administrator role is different from the global administrator user role. This contest administrator role is specific to each contest, and must be set manually in a contest even though the user is an administrator.
 
