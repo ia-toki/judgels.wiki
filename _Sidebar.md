@@ -1,4 +1,8 @@
 - [Introduction](https://github.com/ia-toki/judgels/wiki/Introduction-to-Judgels)
+- [Administrator's Guide](https://github.com/ia-toki/judgels/wiki/Administrator's-Guide)
+  - [User Management](https://github.com/ia-toki/judgels/wiki/Administrator's-Guide:-User-Management)
+  - [Contests](https://github.com/ia-toki/judgels/wiki/Administrator's-Guide:-Contests)
+  - [Problems](https://github.com/ia-toki/judgels/wiki/Administrator's-Guide:-Problems)
 - [Dev's Guide](https://github.com/ia-toki/judgels/wiki/Dev's-Guide)
   - [Running from source](https://github.com/ia-toki/judgels/wiki/Dev's-Guide:-Running-from-source)
   - For backend:
