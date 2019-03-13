@@ -1,19 +1,18 @@
-This guide is intended for the supervisors, managers and administrators managing the contests.
+This guide is intended for the supervisors, managers and administrators managing the users, contests and training lessons.
 
-## Judgels Services
+## Basic Concepts
 
-Judgels is composed of several interacting services, which may be deployed selectively:
+- [User Management](https://github.com/ia-toki/judgels/wiki/Administrator's-Guide:-User-Management)
+- [Contests](https://github.com/ia-toki/judgels/wiki/Administrator's-Guide:-Contests)
+- [Problems](https://github.com/ia-toki/judgels/wiki/Administrator's-Guide:-Problems)
 
-| Service Name | Description |
-| --- | --- |
-| Raphael | React.js single-page-app used as the frontend for the new (non-legacy) services |
-| Jophiel | Single-sign-on service; handles auth and user management |
-| Uriel | Handles competitions (registration, submissions, scoreboard generation, clarifications) and grading for bundle item (non-programming) submissions |
-| Gabriel | Grades programming submissions |
-| Sealtiel | A message queue service, mostly used for communication between Uriel and Gabriel |cd 
-| Sandalphon (legacy) | Problem repository: stores problem content, configuration and extra files |
-| Jerahmeel (legacy) | Handles training lessons and problems |
+## Tutorials
 
-## Deploying Judgels
+- Deploying Judgels
+- Adding problems
+- Hosting a contest
+- Creating a training lesson
+- Hosting a rated contest
+- Backup and restore data
 
 // TODO
