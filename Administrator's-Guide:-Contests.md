@@ -22,13 +22,12 @@ Contests have the following general settings:
 - See frozen scoreboard
 - Ask clarifications (if enabled)
 
-**Supervisor**: help to monitor a contest by doing actions that are mostly invisible to the contestant.
+**Supervisor**: help to monitor a contest by doing actions that are mostly invisible to the contestant. A supervisor may be given extra management permissions selectively.
 - See contestants list
 - See all submissions
 - See programming submission verdicts (but not for non-programming submissions)
 - See clarifications (if enabled)
 - See unfrozen scoreboard
-May be given extra management permissions selectively.
 
 **Manager**: actively manage a contest.
 - *(all supervisor permissions)*
@@ -45,7 +44,7 @@ May be given extra management permissions selectively.
 - *(all manager permissions)*
 - Create contests
 
-Note: the contest administrator role is different from the global administrator user role. This contest administrator role is specific to each contest, and must be set manually in a contest even though the user is an administrator.
+Note: the Uriel administrator role is different from the global (Jophiel - SSO) administrator user role. This administrator role is specific to Uriel. Most administrative tasks in Uriel requires the Uriel administrator role and will not recognize the global administrator role.
 
 ## Contestants
 
