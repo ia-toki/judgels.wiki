@@ -155,3 +155,6 @@ To be able to submit solutions, you can connect your Uriel to TOKI's staging Sea
 
  * `java.sql.SQLException: Unable to load authentication plugin 'caching_sha2_password'.` when running `../gradlew dbMigrate`
    - Please make sure that you are using MySQL 5.7 (and not later versions)
+
+ * `error: method transform in class Lists cannot be applied to given types` when running `./gradlew check`
+   - This is compilation error when using Java version `1.8.0_25`, not sure which exact minimum version that compiles successfully but `1.8.0_201` worked.
