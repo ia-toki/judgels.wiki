@@ -44,12 +44,6 @@ This section explains how to run the Judgels platform locally from source, with 
 
 1. Make sure the tests pass before moving on to the next sections.
 
-   - If you get `Error: EMFILE: too many open files, watch` on macOS, run:
-
-         brew install watchman
-
-     See https://github.com/facebook/create-react-app/issues/4540 for more details.
-
 ## Setting up Jophiel
 
 1. Create a new local database called `judgels_jophiel`.
@@ -150,11 +144,18 @@ To be able to submit solutions, you can connect your Uriel to TOKI's staging Sea
 
 ## Troubleshooting
 
+ * `Error: EMFILE: too many open files, watch` on macOS when running `yarn test`
+   - To fix this, run:
+
+         brew install watchman
+
+     See https://github.com/facebook/create-react-app/issues/4540 for more details.
+
  * `java.lang.IllegalStateException: Could not find a valid Docker environment.` when running `./gradlew check`
-   - This is due to the Docker not setup yet&mdash;we can ignore Docker errors for now.
+   - This is due to the Docker not set up yet. Docker is required for running Sealtiel integration tests. This is not blocking if you don't want to install Docker.
 
  * `java.sql.SQLException: Unable to load authentication plugin 'caching_sha2_password'.` when running `../gradlew dbMigrate`
    - Please make sure that you are using MySQL 5.7 (and not later versions)
 
  * `error: method transform in class Lists cannot be applied to given types` when running `./gradlew check`
-   - This is compilation error when using Java version `1.8.0_25`, not sure which exact minimum version that compiles successfully but Java version `1.8.0_201` worked.
+   - This is compilation error when using Java version `1.8.0_25`, not sure which exact minimum version that compiles successfully but Java version `1.8.0_201` works.
