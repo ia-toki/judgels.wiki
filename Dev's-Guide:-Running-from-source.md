@@ -5,6 +5,7 @@ This section explains how to run the Judgels platform locally from source, with 
 - [Setting up frontend project](#setting-up-frontend-project)
 - [Setting up Jophiel](#setting-up-jophiel)
 - [Setting up Uriel](#setting-up-uriel)
+- [Setting up Jerahmeel](#setting-up-jerahmeel)
 - [Running the microservices](#running-the-microservices)
 - [Optional: setting up Sandalphon (staging)](#optional-setting-up-sandalphon-staging)
 - [Optional: setting up Sandalphon (locally)](#optional-setting-up-sandalphon-locally)
@@ -64,6 +65,12 @@ This section explains how to run the Judgels platform locally from source, with 
 
 The steps are similar to Jophiel's above. Just replace all occurrences of `jophiel` to `uriel`.
 
+## Setting up Jerahmeel
+
+The steps are similar to Jophiel's above. Just replace all occurrences of `jophiel` to `jerahmeel`.
+
+Additionally, untar the tar.gz files from `seeds/jerahmeel/var/data/*` to `jerahmeel-dist/var/data/`, to be able to see submission files.
+
 ## Running the microservices
 
 1. Run Jophiel server:
@@ -74,6 +81,7 @@ The steps are similar to Jophiel's above. Just replace all occurrences of `jophi
    - To make sure that it is running correctly, hit the version endpoint: `http://localhost:9001/api/v2/version`. It should return the current version string.
 
 1. Similary, run Uriel server. By default, it will listen to port 9004.
+1. Similary, run Jerahmeel server. By default, it will listen to port 9005.
 1. Run Raphael server:
 
    - Go to `judgels-frontends/raphael`.
@@ -88,7 +96,7 @@ Congratulations, you have successfully run Judgels from source!
 
 ## Optional: setting up Sandalphon (staging)
 
-To be able to view problems, you can connect your Uriel to TOKI's staging Sandalphon as follows:
+To be able to view problems, you can connect your Uriel and Jerahmeel to TOKI's staging Sandalphon as follows:
 
 1. Go to Uriel directory (`judgels-backends/uriel`).
 1. Open the config file `uriel-dist/var/conf/uriel.yml`.
@@ -100,6 +108,7 @@ To be able to view problems, you can connect your Uriel to TOKI's staging Sandal
          clientSecret: sandalphon-staging
 
 1. Verify that you can view the problems in the contests.
+1. Do the similar steps for Jerahmeel.
 
 ## Optional: setting up Sandalphon (locally)
 
@@ -115,17 +124,20 @@ You can also run Sandalphon from source locally.
 1. Under `db.default`, modify `url`, `username`, and `password` as necessary.
 1. Run Sandalphon locally, run `../gradlew runPlayBinary`.
 1. To connect Uriel and Sandalphon, edit the config file `judgels-backends/uriel/uriel-dist/var/conf/uriel.yml`. Under `uriel:`, set the `sandalphon:` keys as follows:
-```
-sandalphon:
-    baseUrl: https://localhost:9002
-    clientJid: JIDSACL-uriel-local
-    clientSecret: sandalphon-local
-```
+
+       sandalphon:
+         baseUrl: https://localhost:9002
+         clientJid: JIDSACL-uriel-local
+         clientSecret: sandalphon-local
+
 1. Now, you can access Sandalphon at `localhost:9002` to add problem and insert into contest.
+1. Do similar steps for Jerahmeel.
 
 ## Optional: setting up Sealtiel
 
 To be able to submit solutions, you can connect your Uriel to TOKI's staging Sealtiel as follows:
+
+**NOTE: Sealtiel in staging might be down from time to time for resource saving. These steps MIGHT FAIL.**
 
 1. Go to Uriel directory (`judgels-backends/uriel`).
 1. Open the config file `uriel-dist/var/conf/uriel.yml`.
@@ -136,7 +148,8 @@ To be able to submit solutions, you can connect your Uriel to TOKI's staging Sea
          clientJid: JIDSECL-uriel
          clientSecret: sealtiel-staging
 
-1. Verify that you can submit solutions in the contests. Note that currently, your solutions won't be graded yet.
+1. Verify that you can submit solutions in the contests.
+1. Do similar steps for Jerahmeel.
 
 ## Miscellaneous
 
