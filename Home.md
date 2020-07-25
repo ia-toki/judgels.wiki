@@ -4,9 +4,9 @@ Welcome to Judgels wiki! This wiki is divided into 4 sections:
 
 An introduction to Judgels project. Good for getting started to know about Judgels.
 
-## Admin's Guide
+## [Admin's Guide](https://github.com/ia-toki/judgels/wiki/Admin's-Guide)
 
-[WIP] How to install Judgels.
+How to deploy/install Judgels.
 
 ## Operator's Guide
 
