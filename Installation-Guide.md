@@ -6,6 +6,23 @@ This section explains how to deploy Judgels with minimal configuration:
 - Docker for services except MySQL database.
 - Gabriel with [default image](https://github.com/ia-toki/tlx-gabriel).
 
+Documentation for advanced configuration is WIP.
+
+- [Requirements](https://github.com/ia-toki/judgels/wiki/Installation-Guide#requirements)
+- [Machine setup](https://github.com/ia-toki/judgels/wiki/Installation-Guide#machine-setup)
+- [Deployment](https://github.com/ia-toki/judgels/wiki/Installation-Guide#deployment)
+  * [A. Creating deployment directory](https://github.com/ia-toki/judgels/wiki/Installation-Guide#a-creating-deployment-directory)
+  * [B. Provisioning machines](https://github.com/ia-toki/judgels/wiki/Installation-Guide#b-provisioning-machines)
+  * [C. Generating secrets](https://github.com/ia-toki/judgels/wiki/Installation-Guide#c-generating-secrets)
+  * [D. Setting up NGINX + domains](https://github.com/ia-toki/judgels/wiki/Installation-Guide#d-setting-up-nginx--domains-if-necessary)
+  * [E. Deploying database (MySQL + phpMyAdmin)](https://github.com/ia-toki/judgels/wiki/Installation-Guide#e-deploying-database-mysql--phpmyadmin)
+  * [F. Deploying Jophiel](https://github.com/ia-toki/judgels/wiki/Installation-Guide#f-deploying-jophiel)
+  * [G. Deploying Raphael](https://github.com/ia-toki/judgels/wiki/Installation-Guide#g-deploying-raphael)
+  * [H. Deploying Sealtiel + RabbitMQ](https://github.com/ia-toki/judgels/wiki/Installation-Guide#h-deploying-sealtiel--rabbitmq)
+  * [I. Deploying Sandalphon](https://github.com/ia-toki/judgels/wiki/Installation-Guide#i-deploying-sandalphon)
+  * [J. Deploying Uriel](https://github.com/ia-toki/judgels/wiki/Installation-Guide#j-deploying-uriel)
+  * [K. Deploying Gabriel](https://github.com/ia-toki/judgels/wiki/Installation-Guide#k-deploying-gabriel)
+
 ## Requirements
 
 - Local workstation with [Ansible](https://www.ansible.com/)
@@ -45,7 +62,7 @@ Firstly, we need to decide on how many (virtual) machines we need. Below are som
         ln -s ~/judgels-deployment dist
 
 This directory consists of two files: `hosts` and `env.yml`. They describe the parameters of a Judgels deployment.
-- `hosts` is an [Ansible repository](https://docs.ansible.com/ansible/latest/user_guide/intro_inventory.html) describing the VMs to which Judgels is to be deployed.
+- `hosts` is an [Ansible inventory](https://docs.ansible.com/ansible/latest/user_guide/intro_inventory.html) describing the VMs to which Judgels is to be deployed.
 - `env.yml` is a file containing environment variables, which will be used in for Ansible playbook [roles](https://github.com/ia-toki/judgels/tree/master/deployment/ansible/roles) during deployment.
 
 It is recommended to track this deployment directory in a version control as the source of truth of our Judgels deployment.
