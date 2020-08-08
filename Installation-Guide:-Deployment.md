@@ -7,24 +7,24 @@ This section explains how to deploy Judgels with minimal configuration:
 
 See [this page](https://github.com/ia-toki/judgels/wiki/Installation-Guide:-Advanced-configurations) for more advanced configurations.
 
-- [A. Creating deployment directory](#a-creating-deployment-directory)
-- [B. Provisioning machines](#b-provisioning-machines)
-- [C. Generating secrets](#c-generating-secrets)
-- [D. Setting up NGINX + domains (if necessary)](#d-setting-up-nginx--domains-if-necessary)
-- [E. Deploying database (MySQL + phpMyAdmin)](#e-deploying-database-mysql--phpmyadmin)
-- [F. Deploying Jophiel](#f-deploying-jophiel)
-- [G. Deploying Raphael](#g-deploying-raphael)
-- [H. Deploying Sealtiel + RabbitMQ](#h-deploying-sealtiel--rabbitmq)
-- [I. Deploying Sandalphon](#i-deploying-sandalphon)
-- [J. Deploying Uriel](#j-deploying-uriel)
-- [K. Deploying Gabriel](#k-deploying-gabriel)
+- [1. Creating deployment directory](#1-creating-deployment-directory)
+- [2. Provisioning machines](#2-provisioning-machines)
+- [3. Generating secrets](#3-generating-secrets)
+- [4. Setting up NGINX + domains (if necessary)](#4-setting-up-nginx--domains-if-necessary)
+- [5. Deploying database (MySQL + phpMyAdmin)](#5-deploying-database-mysql--phpmyadmin)
+- [6. Deploying Jophiel](#6-deploying-jophiel)
+- [7. Deploying Raphael](#7-deploying-raphael)
+- [8. Deploying Sealtiel + RabbitMQ](#8-deploying-sealtiel--rabbitmq)
+- [9. Deploying Sandalphon](#9-deploying-sandalphon)
+- [10. Deploying Uriel](#10-deploying-uriel)
+- [11. Deploying Gabriel](#11-deploying-gabriel)
 
-## A. Creating deployment directory
+## 1. Creating deployment directory
 
-1. Clone this repository (https://github.com/ia-toki/judgels).
-1. Go to `deployment/ansible`.
-1. Copy the directory `dist-example` somewhere else and rename. Let's say we copy it and rename as `~/judgels-deployment`.
-1. Inside `deployment/ansible`, create a symbolic link:
+1. On the local workstation, clone this repository (https://github.com/ia-toki/judgels).
+2. Go to `deployment/ansible`.
+3. Copy the directory `dist-example` somewhere else and rename. Let's say we copy it and rename as `~/judgels-deployment`.
+4. Inside `deployment/ansible`, create a symbolic link:
 
         ln -s ~/judgels-deployment dist
 
@@ -36,14 +36,14 @@ It is recommended to track this deployment directory in a version control as the
 
 We will complete the values in both files in the next steps.
 
-## B. Provisioning machines
+## 2. Provisioning machines
 
 1. Put the IP address of the all participating machines, one in a line, in the `[judgels]` group in `hosts`.
-1. In `deployment/ansible`, Run
+1. In `deployment/ansible`, run
    
         ansible-playbook -e @dist/env.yml playbooks/provision-machine.yml
 
-## C. Generating secrets
+## 3. Generating secrets
 
 In `env.yml`, generate different random strings for these values:
 - `db_root_password`
@@ -55,9 +55,9 @@ In `env.yml`, generate different random strings for these values:
 - `sealtiel_uriel_secret`
 - `sealtiel_gabriel_secret`
 
-## D. Setting up NGINX + domains (if necessary)
+## 4. Setting up NGINX + domains (if necessary)
 
-Here are the networking requirement between services:
+Here are the networking requirements between services:
 
 - Raphael, Jophiel, Sandalphon, and Uriel need to be accessible from contestant workstations.
 - Sealtiel needs to be accessible from Gabriel machines.
@@ -65,12 +65,12 @@ Here are the networking requirement between services:
 
 These are the default ports that they run at:
 
-- `raphael`: `localhost:5000`
-- `jophiel`: `localhost:9001`
-- `sandalphon`: `localhost:9002`
-- `sealtiel`: `localhost:9003`
-- `uriel`: `localhost:9004`
-- RabbitMQ management UI: `localhost:15672`
+- `raphael`: `5000`
+- `jophiel`: `9001`
+- `sandalphon`: `9002`
+- `sealtiel`: `9003`
+- `uriel`: `9004`
+- RabbitMQ management UI: `15672`
 
 If we don't want to expose the ports, we can set up 4 domains and use NGINX to proxy them to the correct ports.
 
@@ -89,16 +89,16 @@ Then, for each participating machine, do the following steps:
 
 1. Identify what services (except Gabriel) will be deployed to that machine.
    * For example, let's say it's Raphael, Jophiel, Sealtiel, Uriel, RabbitMQ.
-1. In `env.yml`, modify the corresponding service's value of `nginx_xxx` to be equal to the above values, and temporarily delete the values not being deployed to the machine.
+2. In `env.yml`, modify the corresponding service's value of `nginx_xxx` to be equal to the above values, and temporarily delete the values not being deployed to the machine.
    * In this example, we need to have `nginx_raphael_url`, `nginx_jophiel_url`, `nginx_sealtiel_url`, `nginx_uriel_url`, and `nginx_rabbitmq_mgmt_url`, and **NOT** others.
-1. In `hosts`, add **ONLY** the machine IP address to `[judgels]` group.
-1. Run
+3. In `hosts`, add **ONLY** the machine IP address to `[judgels]` group.
+4. Run
    
         ansible-playbook -e @dist/env.yml playbooks/deploy-nginx-certbot.yml
-1. This will also install Let's Encrypt cert for the domains.
-1. Repeat these steps for remaining machines.
+5. This will also install Let's Encrypt cert for the domains.
+6. Repeat these steps for remaining machines.
 
-## E. Deploying database (MySQL + phpMyAdmin)
+## 5. Deploying database (MySQL + phpMyAdmin)
 
 1. Put the IP address of the machine hosting database, in the `[database]` group in `hosts`.
 1. In `env.yml`, modify the following config:
@@ -107,9 +107,9 @@ Then, for each participating machine, do the following steps:
 1. Run
    
         ansible-playbook -e @dist/env.yml playbooks/deploy-database.yml
-1. phpMyAdmin can be accessed at port `:8080`.
+1. phpMyAdmin can be accessed at port `8080`.
 
-## F. Deploying Jophiel
+## 6. Deploying Jophiel
 
 1. Put the IP address of the machine hosting Jophiel, in the `[jophiel]` group in `hosts`.
 1. Run
@@ -120,7 +120,7 @@ Then, for each participating machine, do the following steps:
 
         http://<host>:9001/api/v2/ping
 
-## G. Deploying Raphael
+## 7. Deploying Raphael
 
 1. Put the IP address of the machine hosting Raphael, in the `[raphael]` group in `hosts`.
 1. In `env.yml`, modify the following config:
@@ -140,7 +140,7 @@ Then, for each participating machine, do the following steps:
  
 1. (It's OK to see some internal server errors at this point because deployment is not completed yet.)
 
-## H. Deploying Sealtiel + RabbitMQ
+## 8. Deploying Sealtiel + RabbitMQ
 
 1. Put the IP address of the machine hosting Sealtiel/RabbitMQ, in the `[sealtiel]` group in `hosts`.
 1. In `env.yml`, modify the following config:
@@ -158,7 +158,7 @@ Then, for each participating machine, do the following steps:
  
         http://<host>:15672 / domain for RabbitMQ management UI
 
-## I. Deploying Sandalphon
+## 9. Deploying Sandalphon
 
 1. Put the IP address of the machine hosting Sandalphon, in the `[sandalphon]` group in `hosts`.
 1. Run
@@ -169,7 +169,7 @@ Then, for each participating machine, do the following steps:
         http://<host>:9002 / domain for Sandalphon
 1. Verify that we can log in.
 
-## J. Deploying Uriel
+## 10. Deploying Uriel
 
 1. Put the IP address of the machine hosting Uriel, in the `[uriel]` group in `hosts`.
 1. Run
@@ -180,7 +180,7 @@ Then, for each participating machine, do the following steps:
 
         http://<host>:9004/api/v2/ping
 
-## K. Deploying Gabriel
+## 11. Deploying Gabriel
 
 1. Put the IP address(es) of the machine(s) hosting Gabriel, in the `[gabriel]` group in `hosts`.
 1. In `env.yml`, modify the following config:
