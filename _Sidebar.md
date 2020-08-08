@@ -1,5 +1,8 @@
 - [Introduction](https://github.com/ia-toki/judgels/wiki/Introduction-to-Judgels)
 - [Installation Guide](https://github.com/ia-toki/judgels/wiki/Installation-Guide)
+  - [Machine setup](https://github.com/ia-toki/judgels/wiki/Installation-Guide:-Machine-setup)
+  - [Deployment](https://github.com/ia-toki/judgels/wiki/Installation-Guide:-Deployment)
+  - [Advanced configurations](https://github.com/ia-toki/judgels/wiki/Installation-Guide:-Advanced-configurations)
 - [Admin's Guide](https://github.com/ia-toki/judgels/wiki/Admin's-Guide)
 - [Dev's Guide](https://github.com/ia-toki/judgels/wiki/Dev's-Guide)
   - [Running from source](https://github.com/ia-toki/judgels/wiki/Dev's-Guide:-Running-from-source)
