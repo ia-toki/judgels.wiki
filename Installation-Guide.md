@@ -3,11 +3,12 @@ This section explains how to install Judgels.
 
 ## Requirements
 
-- Local workstation with [Ansible](https://www.ansible.com/)
-- (Virtual) machines for hosting Judgels. For example, [DigitalOcean droplets](https://www.digitalocean.com/products/droplets/)
+- (Virtual) machines for hosting Judgels deployment. For example, [DigitalOcean droplets](https://www.digitalocean.com/products/droplets/).
+- A local workstation for running installation commands via [Ansible](https://www.ansible.com/).
 
-## Guides
+## Steps
 
-- [Machine setup](https://github.com/ia-toki/judgels/wiki/Installation-Guide:-Machine-setup)
-- [Deployment](https://github.com/ia-toki/judgels/wiki/Installation-Guide:-Deployment)
-- [Advanced configurations](https://github.com/ia-toki/judgels/wiki/Installation-Guide:-Advanced-configurations)
+1. Decide on the [machine setup](https://github.com/ia-toki/judgels/wiki/Installation-Guide:-Machine-setup) we want to use for this installation.
+1. Install Ansible on the local workstation.
+1. [Deploy](https://github.com/ia-toki/judgels/wiki/Installation-Guide:-Deployment) Judgels via Ansible.
+1. Tweak some [advanced configurations](https://github.com/ia-toki/judgels/wiki/Installation-Guide:-Advanced-configurations) if necessary.
