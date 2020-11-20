@@ -19,5 +19,5 @@ This section explains the basic knowledge required for understanding Judgels cod
 
 ## Application layers
 
-- **API modules**: TypeScript representation of backend endpoints. Example: `user.js`
+- **API modules**: JavaScript representation of backend endpoints. Example: `user.js`
 - **Actions**: Redux thunks that handle backend API calls. Example: `userActions.js`
