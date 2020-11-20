@@ -6,12 +6,11 @@ This section explains the basic knowledge required for understanding Judgels cod
 
 ## Tech stack
 
-- [TypeScript](https://www.typescriptlang.org/)
-- [Prettier](https://prettier.io/)
-- [Yarn](https://yarnpkg.com/)
 - [React](https://reactjs.org/) with [create-react-app-typescript](https://github.com/wmonk/create-react-app-typescript)
 - [Redux](https://redux.js.org/)
+- [Yarn](https://yarnpkg.com/)
 - [Palantir Blueprint](https://blueprintjs.com/)
+- [Prettier](https://prettier.io/)
 
 ## Authentication
 
