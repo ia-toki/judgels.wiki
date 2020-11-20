@@ -6,7 +6,7 @@ This section explains the basic knowledge required for understanding Judgels cod
 
 ## Tech stack
 
-- [React](https://reactjs.org/) with [create-react-app-typescript](https://github.com/wmonk/create-react-app-typescript)
+- [React](https://reactjs.org/) with [create-react-app](https://create-react-app.dev)
 - [Redux](https://redux.js.org/)
 - [Yarn](https://yarnpkg.com/)
 - [Palantir Blueprint](https://blueprintjs.com/)
@@ -19,5 +19,5 @@ This section explains the basic knowledge required for understanding Judgels cod
 
 ## Application layers
 
-- **API modules**: TypeScript representation of backend endpoints. Example: `user.ts`
-- **Actions**: Redux thunks that handle backend API calls. Example: `userActions.ts`
+- **API modules**: TypeScript representation of backend endpoints. Example: `user.js`
+- **Actions**: Redux thunks that handle backend API calls. Example: `userActions.js`
