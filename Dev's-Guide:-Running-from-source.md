@@ -115,7 +115,7 @@ To be able to view problems, you can connect your Uriel and Jerahmeel to TOKI's 
 You can also run Sandalphon from source locally.
 
 1. Create a new local database called `judgels_sandalphon`.
-1. Go to Sandalphon directory (`judgels-backend/judgels-play/sandalphon`).
+1. Go to Sandalphon directory (`judgels-backends/judgels-play/sandalphon`).
 1. Copy the example config:
 
        cp conf/application_default.conf conf/application.conf
