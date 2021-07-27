@@ -6,7 +6,7 @@ This section explains the basic knowledge required for understanding Judgels cod
 
 ## Tech stack
 
-- [React](https://reactjs.org/) with [create-react-app](https://create-react-app.dev)
+- [Preact](https://preactjs.com) (using `preact/compat` for compatibility with React)
 - [Redux](https://redux.js.org/)
 - [Yarn](https://yarnpkg.com/)
 - [Palantir Blueprint](https://blueprintjs.com/)
