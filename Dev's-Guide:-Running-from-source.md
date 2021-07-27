@@ -65,7 +65,7 @@ The steps are similar to Jophiel's above. Just replace all occurrences of `jophi
    - Go to `judgels-backends/sandalphon`.
    - Run: `../gradlew runPlay`.
    - By default, it will listen to port 9002.
-   - Open http://localhost:9002
+   - Open http://localhost:9002.
 1. Sandalphon will run the database migration automatically.
 1. Verify that there are tables generated in the database.
 
@@ -74,7 +74,6 @@ The steps are similar to Jophiel's above. Just replace all occurrences of `jophi
 1. Import the seed data (`seeds/judgels.sql`) to the database.
 1. Untar the tar.gz files from `seeds/jerahmeel/var/data/*` to `jerahmeel-dist/var/data/`, to be able to see submission files.
 1. Untar the tar.gz files from `seeds/sandalphon/var/data/*` to `sandalphon-app/var/data/`, to be able to see problems / lessons.
-1. Verify that there data generated in the database.
 
 ## Setting up frontend project
 
