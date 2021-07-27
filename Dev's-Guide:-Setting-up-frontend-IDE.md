@@ -11,6 +11,6 @@ Any IDE, but we highly recommend using VS Code. This section will only cover set
 
 1. Open VS Code.
 1. Open `judgels-frontends/raphael` directory. The project should now be ready.
-1. Install [TypeScript Extension Pack extension](https://marketplace.visualstudio.com/items?itemName=loiane.ts-extension-pack).
+1. Install Prettier extension,
 1. Open Settings, and then enable Text Editor -> Formatting -> Format On Save option.
 1. You're done!
