@@ -15,10 +15,7 @@ Judgels consists of several microservices, each having a codename after a Greek 
 - **Sandalphon** (Repository Gate): manages problems.
 - **Uriel** (Competition Gate): manages contests.
 - **Jerahmeel** (Training Gate): manages training and problem archives.
-- **Sealtiel** (Message Gate): manages grading requests and responses between microservices.
 - **Gabriel** (Grader): grades submissions.
-
-Each of the microservices can be installed and scaled independently.
 
 ## Credit
 
