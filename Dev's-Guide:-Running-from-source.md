@@ -3,9 +3,10 @@ This section explains how to run the Judgels platform locally from source, with 
 - [Prerequisites](#prerequisites)
 - [Setting up backend project](#setting-up-backend-project)
 - [Setting up Jophiel](#setting-up-jophiel)
-- [Setting up Sandalphon](#setting-up-sandalphon)
 - [Setting up Uriel](#setting-up-uriel)
 - [Setting up Jerahmeel](#setting-up-jerahmeel)
+- [Setting up Sandalphon](#setting-up-sandalphon)
+- [Importing seed data](#importing-seed-data)
 - [Setting up frontend project](#setting-up-frontend-project)
 - [Running the microservices](#running-the-microservices)
 - [Miscellaneous](#miscellaneous)
@@ -42,6 +43,14 @@ This section explains how to run the Judgels platform locally from source, with 
 1. Run database migration: `../gradlew dbMigrate`.
 1. Verify that there are tables generated in the database.
 
+## Setting up Uriel
+
+The steps are similar to Jophiel's above. Just replace all occurrences of `jophiel` to `uriel`.
+
+## Setting up Jerahmeel
+
+The steps are similar to Jophiel's above. Just replace all occurrences of `jophiel` to `jerahmeel`.
+
 ## Setting up Sandalphon
 
 1. Go to Sandalphon directory (`judgels-backends/sandalphon`).
@@ -51,16 +60,14 @@ This section explains how to run the Judgels platform locally from source, with 
 
 1. Open the config file `application.conf`.
 1. Under `db.default`, modify `url`, `username`, and `password` as necessary.
+1. Run Sandalphon server:
 
-## Setting up Uriel
-
-The steps are similar to Jophiel's above. Just replace all occurrences of `jophiel` to `uriel`.
-
-## Setting up Jerahmeel
-
-The steps are similar to Jophiel's above. Just replace all occurrences of `jophiel` to `jerahmeel`.
-
-Additionally, untar the tar.gz files from `seeds/jerahmeel/var/data/*` to `jerahmeel-dist/var/data/`, to be able to see submission files.
+   - Go to `judgels-backends/sandalphon`.
+   - Run: `../gradlew runPlay`.
+   - By default, it will listen to port 9002.
+   - Open http://localhost:9002
+1. Sandalphon will run the database migration automatically.
+1. Verify that there are tables generated in the database.
 
 ## Importing seed data
 
