@@ -2,14 +2,12 @@ This section explains how to run the Judgels platform locally from source, with 
 
 - [Prerequisites](#prerequisites)
 - [Setting up backend project](#setting-up-backend-project)
-- [Setting up frontend project](#setting-up-frontend-project)
 - [Setting up Jophiel](#setting-up-jophiel)
+- [Setting up Sandalphon](#setting-up-sandalphon)
 - [Setting up Uriel](#setting-up-uriel)
 - [Setting up Jerahmeel](#setting-up-jerahmeel)
+- [Setting up frontend project](#setting-up-frontend-project)
 - [Running the microservices](#running-the-microservices)
-- [Optional: setting up Sandalphon (staging)](#optional-setting-up-sandalphon-staging)
-- [Optional: setting up Sandalphon (locally)](#optional-setting-up-sandalphon-locally)
-- [Optional: setting up Sealtiel](#optional-setting-up-sealtiel)
 - [Miscellaneous](#miscellaneous)
 - [Troubleshooting](#troubleshooting)
 
@@ -31,20 +29,6 @@ This section explains how to run the Judgels platform locally from source, with 
 
 1. Make sure the tests pass before moving on to the next sections.
 1. Create a new local database called `judgels`.
-
-
-## Setting up frontend project
-
-1. Go to Raphael directory (`judgels-frontends/raphael`).
-1. Copy the example config:
-
-       cp public/var/conf/raphael.js.example public/var/conf/raphael-v4.js
-
-1. Run: `yarn && yarn test`
-
-   This will download all required NPM dependencies and run the tests. Note that it may take quite a while for the first time.
-
-1. Make sure the tests pass before moving on to the next sections.
 
 ## Setting up Jophiel
 
@@ -84,6 +68,19 @@ Additionally, untar the tar.gz files from `seeds/jerahmeel/var/data/*` to `jerah
 1. Untar the tar.gz files from `seeds/jerahmeel/var/data/*` to `jerahmeel-dist/var/data/`, to be able to see submission files.
 1. Untar the tar.gz files from `seeds/sandalphon/var/data/*` to `sandalphon-app/var/data/`, to be able to see problems / lessons.
 1. Verify that there data generated in the database.
+
+## Setting up frontend project
+
+1. Go to Raphael directory (`judgels-frontends/raphael`).
+1. Copy the example config:
+
+       cp public/var/conf/raphael.js.example public/var/conf/raphael-v4.js
+
+1. Run: `yarn && yarn test`
+
+   This will download all required NPM dependencies and run the tests. Note that it may take quite a while for the first time.
+
+1. Make sure the tests pass before moving on to the next sections.
 
 ## Running the microservices
 
