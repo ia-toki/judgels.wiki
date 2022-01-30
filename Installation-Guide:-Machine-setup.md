@@ -1,21 +1,13 @@
-This section explains on how to decide on how many (virtual) machines we need. Below are some choices.
+This section explains (virtual) machines needed to install Judgels.
 
-## Minimum setup
+## Recommended setup
 
-- 1 VM for everything.
-  * At least 8 GB of RAM is recommended.
-  * Gabriel can directly access test case files as it lives in the same machine as Sandalphon.
-  * Cannot scale Gabriel.
+This setup has been used for Indonesian national olympiad in informatics, which has ~ 100 contestants.
 
-## OK setup
-
-- 1 VM for database, Raphael, Jophiel, Sandalphon, Uriel, RabbitMQ.
-- One or more VMs for Gabriels.
-  * Need to rsync test cases to all Gabriel VMs.
-
-## Best setup
-
-- 1 VM for Raphael, Jophiel, Uriel, RabbitMQ.
-- 1 VM for database, Sandalphon.
-- One or more VMs for Gabriels.
-  * Need to rsync test cases to all Gabriel VMs.
+- 1 VM for database, Nginx, Raphael, Jophiel, Sandalphon, Uriel, RabbitMQ.
+  * 4 GB RAM
+  * 2 CPUs
+- 2 (or more) VMs for Gabriel
+  * 4 GB RAM
+  * 2 CPUs
+  * 2 workers per machine
