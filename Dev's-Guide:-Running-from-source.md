@@ -56,6 +56,10 @@ The seed data contains:
        cp public/var/conf/raphael-v9.js.example public/var/conf/raphael-v9.js
 
 1. (Optional) If you are developing for TLX, open the config file (`public/var/conf/raphael-v9.js`) and change `window.conf.mode` to `TLX`.
+1. Install client app dependencies:
+
+       yarn install
+
 1. Finally, run the client app:
 
        yarn start
