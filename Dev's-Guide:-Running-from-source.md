@@ -50,12 +50,12 @@ The seed data contains:
 
 ## Running the client app
 
-1. Go to `judgels-client/raphael`.
+1. Go to `judgels-client`.
 1. Copy the example config:
 
-       cp public/var/conf/raphael-v9.js.example public/var/conf/raphael-v9.js
+       cp public/var/conf/judgels-client.js.example public/var/conf/judgels-client.js
 
-1. (Optional) If you are developing for TLX, open the config file (`public/var/conf/raphael-v9.js`) and change `window.conf.mode` to `TLX`.
+1. (Optional) If you are developing for TLX, open the config file (`public/var/conf/judgels-client.js`) and change `window.conf.mode` to `TLX`.
 1. Install client app dependencies:
 
        yarn install
