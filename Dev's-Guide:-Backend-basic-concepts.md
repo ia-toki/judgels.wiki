@@ -11,13 +11,24 @@ This section explains the basic knowledge required for understanding Judgels cod
 
 - Java 8
 - [Gradle](https://gradle.org/) as build tool
-- [Dropwizard](https://www.dropwizard.io/) for main REST server app
+- [Dropwizard](https://www.dropwizard.io/) as the Java REST / server backend framework
 - [MySQL](https://www.mysql.com/) for database
 - [JPA](https://en.wikipedia.org/wiki/Java_Persistence_API) implemented with [Hibernate](http://hibernate.org/orm/) for ORM
 - [Caffeine](https://github.com/ben-manes/caffeine) for cache
 - [Dagger](https://google.github.io/dagger/) for dependency injection
 - [Immutables](https://immutables.github.io/) for objects immutability
 - [Guava](https://github.com/google/guava) for collections
+
+## Modules
+
+In the application code, we logically divide the resources into several modules / packages:
+
+- **Jophiel**: users, roles, sessions
+- **Sandalphon**: problems, lessons
+- **Uriel**: contests
+- **Jerahmeel**: courses, problemsets
+
+Those module names are also reflected in the database table names as prefixes. For example, users are stored in the `jophiel_user` table.
 
 ## Database design
 
@@ -26,19 +37,19 @@ Judgels adapts the database design explained here: [Phabricator Database Schema]
 - Here, by "objects" we mean objects as in REST resources. For example: users, problems, contests.
 - Each object in Judgels has a database-generated auto-increment ID. We (generally) don't use this ID for referencing objects.
 - Instead, each object in Judgels has a unique identifier called **JID** (Judgels ID) in the form of **JIDXXXXYYYYYYYYYYYYYYYYYYYY**, where X is object type code and Y is a shortened UUID. For example: **JIDUSER7uMucIkm1exJTu7sJvxR**.
-- JIDs as unique identifiers enables easy backup or migration between different Judgels app instances.
+- JIDs as unique identifiers enables easy backup or migration between different Judgels instances.
 - In addition to JID, each object may have user-friendly ID. For example: usernames, problem slugs, contest slugs.
 - Complex properties are stored either on disk database as JSON strings. For example: grading result details.
 - Additionally, each object may have the following columns:
-  - **createdBy**, **createdAt**, **createdIp**: user, time, and IP when this object is created.
-  - **updatedBy**, **updatedAt**, **updatedIp**: user, time, and IP when this object is updated.
+  - **createdBy**, **createdAt**, **createdIp**: user, time, and IP when this object is first created.
+  - **updatedBy**, **updatedAt**, **updatedIp**: user, time, and IP when this object is last updated.
 
 ## Authentication and authorization
 
-- Jophiel (user & auth module) stores the session of a logged-in user as a token in the form of random string.
+- Jophiel stores the session of a logged-in user as a token in the form of random string.
 - An HTTP request to a server endpoint may be accompanied by an `Authorization` header, in the form of `Bearer <token>`, meaning that the request was initiated by the user represented by the bearer token.
 - Jophiel converts the bearer token in the authorization header into a user JID.
-- Each module (Jophiel, Uriel, Sandalphon, Jerahmeel) has its own authorization scheme whether or not to allow certain users to hit certain endpoints.
+- Each module (Jophiel, Uriel, Sandalphon, Jerahmeel) has its own authorization scheme whether or not to allow certain users to hit certain endpoints, based on roles.
 
 ## REST application layers
 

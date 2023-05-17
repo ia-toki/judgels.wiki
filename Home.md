@@ -1,16 +1,6 @@
-Welcome to Judgels wiki! This wiki is divided into 4 sections:
+Welcome to Judgels wiki!
 
-## [Introduction](https://github.com/ia-toki/judgels/wiki/Introduction-to-Judgels)
-
-An introduction to Judgels project. Good for getting started to know about Judgels.
-
-## [Installation Guide](https://github.com/ia-toki/judgels/wiki/Installation-Guide)
-
-How to deploy/install a Judgels instance.
-
-## [Admin's Guide](https://github.com/ia-toki/judgels/wiki/Admin's-Guide)
-
-How to operate and manage a Judgels instance.
+This wiki is intended for Judgels developers. Visit the Judgels website at [judgels.toki.id](https://judgels.toki.id) for user guide, including how to install Judgels.
 
 ## [Dev's Guide](https://github.com/ia-toki/judgels/wiki/Dev's-Guide)
 
