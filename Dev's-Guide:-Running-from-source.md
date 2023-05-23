@@ -77,6 +77,3 @@ Congratulations, you have successfully run Judgels from source!
      brew install watchman
      ```
      See https://github.com/facebook/create-react-app/issues/4540 for more details.
-
- * `error: method transform in class Lists cannot be applied to given types` when running `./gradlew check`
-   - This is compilation error when using Java version `1.8.0_25`, not sure which exact minimum version that compiles successfully but Java version `1.8.0_201` works.
