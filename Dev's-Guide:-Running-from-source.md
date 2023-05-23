@@ -8,7 +8,7 @@ This page explains how to run Judgels locally from source.
 
 ## Prerequisites
 
-- [Java 8/11 JDK](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+- Java 11 JDK
 - [MySQL 8](https://dev.mysql.com/downloads/installer/)
 - [Yarn 1.3+](https://yarnpkg.com/lang/en/docs/install)
 
