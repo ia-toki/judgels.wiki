@@ -10,6 +10,7 @@ This page explains how to run Judgels locally from source.
 
 - Java 11 JDK
 - [MySQL 8](https://dev.mysql.com/downloads/installer/)
+- [Node 20](https://nodejs.org/)
 - [Yarn 1.3+](https://yarnpkg.com/lang/en/docs/install)
 
 ## Running the server app
