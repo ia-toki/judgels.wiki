@@ -40,6 +40,7 @@ This page explains how to run Judgels locally from source.
 1. Import the sample SQL data from `seeds/judgels.sql` to the `judgels` database.
 1. Still in `judgels-backends/judgels-server-app`, untar the `*.tar.gz` files from `seeds/` to `var/data`:
    ```
+   mkdir -p var/data
    tar -xf ../../seeds/problems.tar.gz -C var/data/
    tar -xf ../../seeds/lessons.tar.gz -C var/data/
    tar -xf ../../seeds/submissions.tar.gz -C var/data/
