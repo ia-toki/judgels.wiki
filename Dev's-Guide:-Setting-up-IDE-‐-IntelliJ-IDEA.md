@@ -1,13 +1,4 @@
-This sections explains how to set up IDE for local backend development.
-
-- [Prerequisites](#prerequisites)
-- [Setting up IDEA project](#setting-up-idea-project)
-- [Running server from IDEA](#running-server-from-idea)
-- [Miscellaneous](#miscellaneous)
-
-## Prerequisites
-
-We highly recommend using IntelliJ IDEA. This section will only cover setup on IDEA.
+This sections explains how to set up IntelliJ IDEA for local `judgels-backends` development.
 
 The following steps were tested on IntelliJ IDEA 2023.1.2 Community Edition.
 
