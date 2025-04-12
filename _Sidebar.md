@@ -1,5 +1,8 @@
 - [Dev's Guide](https://github.com/ia-toki/judgels/wiki/Dev's-Guide)
   - [Running from source](https://github.com/ia-toki/judgels/wiki/Dev's-Guide:-Running-from-source)
+  - [Setting up IDE](https://github.com/ia-toki/judgels/wiki/Dev's-Guide:-Setting-up-IDE)
+    - [VS Code](https://github.com/ia-toki/judgels/wiki/Dev's-Guide:-Setting-up-IDE-%E2%80%90-VS-Code)
+    - [IntelliJ IDEA](https://github.com/ia-toki/judgels/wiki/Dev's-Guide:-Setting-up-IDE-%E2%80%90-IntelliJ-IDEA)
   - For backend:
     - [Basic concepts](https://github.com/ia-toki/judgels/wiki/Dev's-Guide:-Backend-basic-concepts)
     - [Setting up IDE](https://github.com/ia-toki/judgels/wiki/Dev's-Guide:-Setting-up-backend-IDE)
