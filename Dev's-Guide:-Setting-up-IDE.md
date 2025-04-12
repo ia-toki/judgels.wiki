@@ -11,4 +11,4 @@ You can develop full-stack on VS Code. See [Setting up IDE - VS Code](https://gi
 Alternatively, you can also:
 
 - develop the client (`judgels-client/`) on VS Code, and
-- develop the backends (`judgels-backends/`) from IntelliJ IDEA. See [Setting up IDE ‐ IntelliJ IDEA](https://github.com/ia-toki/judgels/wiki/Dev's-Guide:-Setting-up-IDE-%E2%80%90-IntelliJ-IDEA) for more details.
+- develop the backends (server and grader) (`judgels-backends/`) from IntelliJ IDEA. See [Setting up IDE ‐ IntelliJ IDEA](https://github.com/ia-toki/judgels/wiki/Dev's-Guide:-Setting-up-IDE-%E2%80%90-IntelliJ-IDEA) for more details.
