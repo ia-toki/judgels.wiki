@@ -1,4 +1,6 @@
-This section explains the basic knowledge required for understanding Judgels codebase on the frontend side.
+This section explains the basic knowledge required for understanding `judgels-client` codebase.
+
+> THIS PAGE IS INCOMPLETE AND MAY CONTAIN OUTDATED INFORMATION
 
 - [Tech stack](#tech-stack)
 - [Authentication](#authentication)
