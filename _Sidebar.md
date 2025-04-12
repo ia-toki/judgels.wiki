@@ -3,9 +3,6 @@
   - [Setting up IDE](https://github.com/ia-toki/judgels/wiki/Dev's-Guide:-Setting-up-IDE)
     - [VS Code](https://github.com/ia-toki/judgels/wiki/Dev's-Guide:-Setting-up-IDE-%E2%80%90-VS-Code)
     - [IntelliJ IDEA](https://github.com/ia-toki/judgels/wiki/Dev's-Guide:-Setting-up-IDE-%E2%80%90-IntelliJ-IDEA)
-  - For backend:
-    - [Basic concepts](https://github.com/ia-toki/judgels/wiki/Dev's-Guide:-Backend-basic-concepts)
-    - [Setting up IDE](https://github.com/ia-toki/judgels/wiki/Dev's-Guide:-Setting-up-backend-IDE)
-  - For frontend:
-    - [Basic concepts](https://github.com/ia-toki/judgels/wiki/Dev's-Guide:-Frontend-basic-concepts)
-    - [Setting up IDE](https://github.com/ia-toki/judgels/wiki/Dev's-Guide:-Setting-up-frontend-IDE)
+  - Basic concepts
+    - [judgels-server](https://github.com/ia-toki/judgels/wiki/Dev's-Guide:-%60judgels%E2%80%90server%60-basic-concepts)
+    - [judgels-client](https://github.com/ia-toki/judgels/wiki/Dev's-Guide:-%60judgels%E2%80%90client%60-basic-concepts)
