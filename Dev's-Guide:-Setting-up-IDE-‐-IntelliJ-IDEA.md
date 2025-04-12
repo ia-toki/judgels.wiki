@@ -1,4 +1,4 @@
-This sections explains how to set up IntelliJ IDEA for local `judgels-backends` development.
+This section explains how to set up IntelliJ IDEA for local `judgels-backends` development.
 
 The following steps were tested on IntelliJ IDEA 2023.1.2 Community Edition.
 
