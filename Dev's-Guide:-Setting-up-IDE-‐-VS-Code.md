@@ -17,3 +17,4 @@ This section explains how to set up VS Code for local Judgels development.
    ./gradlew compileJava
    ```
 - If you modify the fields in such classes, you might also need to manually run the above from the terminal so that the classes are generated again.
+- If you modify dependencies (in `.gradle` files), you might also need to manually run the above again.
