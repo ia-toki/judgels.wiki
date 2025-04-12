@@ -1,4 +1,6 @@
-This section explains the basic knowledge required for understanding Judgels codebase on the backend side.
+This section explains the basic knowledge required for understanding `judgels-server` codebase.
+
+> THIS PAGE IS INCOMPLETE AND MAY CONTAIN OUTDATED INFORMATION
 
 - [Tech stack](#tech-stack)
 - [Database design](#database-design)
@@ -9,7 +11,7 @@ This section explains the basic knowledge required for understanding Judgels cod
 
 ## Tech stack
 
-- Java 8
+- Java 17
 - [Gradle](https://gradle.org/) as build tool
 - [Dropwizard](https://www.dropwizard.io/) as the Java REST / server backend framework
 - [MySQL](https://www.mysql.com/) for database
