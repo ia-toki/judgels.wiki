@@ -8,7 +8,7 @@ This section explains the basic knowledge required for understanding `judgels-cl
 
 ## Tech stack
 
-- [Preact](https://preactjs.com) (using `preact/compat` for compatibility with React)
+- [React](https://react.dev)
 - [Redux](https://redux.js.org/)
 - [Yarn](https://yarnpkg.com/)
 - [Palantir Blueprint](https://blueprintjs.com/)
